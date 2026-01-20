@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutzerklärung - H&G Service</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .legal-page {
+            min-height: 100vh;
+            padding-top: 100px;
+            padding-bottom: 60px;
+            background: var(--bg-dark);
+        }
+
+        .legal-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .legal-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .legal-header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 15px;
+            filter: drop-shadow(0 0 20px rgba(0, 255, 65, 0.4));
+        }
+
+        .legal-header p {
+            color: var(--text-gray);
+            font-size: 1.1rem;
+        }
+
+        .legal-content {
+            background: var(--bg-card);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(0, 255, 65, 0.3);
+        }
+
+        .legal-content h2 {
+            color: var(--primary-color);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            text-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+        }
+
+        .legal-content h2:first-child {
+            margin-top: 0;
+        }
+
+        .legal-content h3 {
+            color: var(--text-light);
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .legal-content p {
+            color: var(--text-gray);
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .legal-content ul {
+            color: var(--text-gray);
+            line-height: 1.8;
+            margin-bottom: 15px;
+            padding-left: 30px;
+        }
+
+        .legal-content strong {
+            color: var(--text-light);
+        }
+
+        .legal-content a {
+            color: var(--primary-color);
+            transition: color 0.3s ease;
+        }
+
+        .legal-content a:hover {
+            color: var(--secondary-color);
+            text-shadow: 0 0 10px rgba(57, 255, 20, 0.6);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--primary-color);
+            font-weight: 500;
+            transition: all 0.3s ease;
+            cursor: none;
+        }
+
+        .back-link:hover {
+            color: var(--secondary-color);
+            text-shadow: 0 0 10px rgba(57, 255, 20, 0.6);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg class="logo-svg" width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00ff41;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#39ff14;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M50 5 L85 27.5 L85 72.5 L50 95 L15 72.5 L15 27.5 Z"
+                              fill="none" stroke="url(#logoGradient)" stroke-width="3"/>
+                        <path d="M30 35 L30 65 M30 50 L45 50 M45 35 L45 65"
+                              stroke="url(#logoGradient)" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M55 45 C55 40 60 35 65 35 C70 35 75 40 75 45 L75 60 C75 65 70 70 65 70 C60 70 55 65 55 60 L55 52.5 L67.5 52.5"
+                              fill="none" stroke="url(#logoGradient)" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M50 5 L85 27.5 L85 72.5 L50 95 L15 72.5 L15 27.5 Z"
+                              fill="none" stroke="url(#logoGradient)" stroke-width="1" opacity="0.3" filter="blur(2)"/>
+                    </svg>
+                    <h2><a href="index.html" style="color: inherit; text-decoration: none;">H&G Service</a></h2>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#leistungen" class="nav-link">Leistungen</a></li>
+                    <li><a href="index.html#ueber-uns" class="nav-link">Über uns</a></li>
+                    <li><a href="index.html#kontakt" class="nav-link">Kontakt</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Legal Content -->
+    <div class="legal-page">
+        <div class="legal-container">
+            <div class="legal-header">
+                <h1>Datenschutzerklärung</h1>
+                <p>Informationen zur Verarbeitung Ihrer Daten gemäß DSGVO</p>
+            </div>
+
+            <div class="legal-content">
+                <h2>1. Datenschutz auf einen Blick</h2>
+
+                <h3>Allgemeine Hinweise</h3>
+                <p>
+                    Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten
+                    passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie
+                    persönlich identifiziert werden können. Ausführliche Informationen zum Thema Datenschutz entnehmen
+                    Sie unserer unter diesem Text aufgeführten Datenschutzerklärung.
+                </p>
+
+                <h3>Datenerfassung auf dieser Website</h3>
+                <p><strong>Wer ist verantwortlich für die Datenerfassung auf dieser Website?</strong></p>
+                <p>
+                    Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten
+                    können Sie dem Impressum dieser Website entnehmen.
+                </p>
+
+                <p><strong>Wie erfassen wir Ihre Daten?</strong></p>
+                <p>
+                    Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen. Hierbei kann es sich z.B. um
+                    Daten handeln, die Sie in ein Kontaktformular eingeben.
+                </p>
+                <p>
+                    Andere Daten werden automatisch oder nach Ihrer Einwilligung beim Besuch der Website durch unsere IT-Systeme
+                    erfasst. Das sind vor allem technische Daten (z.B. Internetbrowser, Betriebssystem oder Uhrzeit des
+                    Seitenaufrufs). Die Erfassung dieser Daten erfolgt automatisch, sobald Sie diese Website betreten.
+                </p>
+
+                <p><strong>Wofür nutzen wir Ihre Daten?</strong></p>
+                <p>
+                    Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der Website zu gewährleisten.
+                    Andere Daten können zur Analyse Ihres Nutzerverhaltens verwendet werden.
+                </p>
+
+                <p><strong>Welche Rechte haben Sie bezüglich Ihrer Daten?</strong></p>
+                <p>
+                    Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und Zweck Ihrer
+                    gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein Recht, die Berichtigung oder
+                    Löschung dieser Daten zu verlangen. Wenn Sie eine Einwilligung zur Datenverarbeitung erteilt haben,
+                    können Sie diese Einwilligung jederzeit für die Zukunft widerrufen. Außerdem haben Sie das Recht, unter
+                    bestimmten Umständen die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.
+                    Des Weiteren steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.
+                </p>
+
+                <h2>2. Hosting</h2>
+                <p>
+                    Wir hosten die Inhalte unserer Website bei folgendem Anbieter:
+                </p>
+                <p>
+                    <em>[Bitte Hosting-Anbieter eintragen, z.B. "Externes Hosting" oder spezifischer Provider]</em>
+                </p>
+                <p>
+                    Die Server unseres Hosting-Anbieters können personenbezogene Daten erfassen. Hierbei kann es sich
+                    insbesondere um IP-Adressen, Kontaktanfragen, Meta- und Kommunikationsdaten, Vertragsdaten,
+                    Kontaktdaten, Namen, Webseitenzugriffe und sonstige Daten, die über eine Website generiert werden,
+                    handeln.
+                </p>
+
+                <h2>3. Allgemeine Hinweise und Pflichtinformationen</h2>
+
+                <h3>Datenschutz</h3>
+                <p>
+                    Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre
+                    personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften sowie
+                    dieser Datenschutzerklärung.
+                </p>
+                <p>
+                    Wenn Sie diese Website benutzen, werden verschiedene personenbezogene Daten erhoben. Personenbezogene
+                    Daten sind Daten, mit denen Sie persönlich identifiziert werden können. Die vorliegende
+                    Datenschutzerklärung erläutert, welche Daten wir erheben und wofür wir sie nutzen. Sie erläutert auch,
+                    wie und zu welchem Zweck das geschieht.
+                </p>
+
+                <h3>Hinweis zur verantwortlichen Stelle</h3>
+                <p>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
+                <p>
+                    <strong>H&G Service</strong><br>
+                    Inhaber: Diyar Maho<br>
+                    Albert-Schweitzer-Str. 24<br>
+                    32120 Hiddenhausen<br><br>
+                    Telefon: 0177 33376682<br>
+                    E-Mail: info@hgservicewerk.de
+                </p>
+                <p>
+                    Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen
+                    über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten (z.B. Namen, E-Mail-Adressen o. Ä.)
+                    entscheidet.
+                </p>
+
+                <h3>Speicherdauer</h3>
+                <p>
+                    Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde, verbleiben
+                    Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung entfällt. Wenn Sie ein
+                    berechtigtes Löschersuchen geltend machen oder eine Einwilligung zur Datenverarbeitung widerrufen,
+                    werden Ihre Daten gelöscht, sofern wir keine anderen rechtlich zulässigen Gründe für die Speicherung
+                    Ihrer personenbezogenen Daten haben (z.B. steuer- oder handelsrechtliche Aufbewahrungsfristen); im
+                    letztgenannten Fall erfolgt die Löschung nach Fortfall dieser Gründe.
+                </p>
+
+                <h3>Hinweis zur Datenweitergabe in die USA und sonstige Drittstaaten</h3>
+                <p>
+                    Wir verwenden unter anderem Tools von Unternehmen mit Sitz in den USA oder sonstigen datenschutzrechtlich
+                    nicht sicheren Drittstaaten. Wenn diese Tools aktiv sind, können Ihre personenbezogene Daten in diese
+                    Drittstaaten übertragen und dort verarbeitet werden. Wir weisen darauf hin, dass in diesen Ländern kein
+                    mit der EU vergleichbares Datenschutzniveau garantiert werden kann.
+                </p>
+
+                <h3>Widerruf Ihrer Einwilligung zur Datenverarbeitung</h3>
+                <p>
+                    Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine
+                    bereits erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten
+                    Datenverarbeitung bleibt vom Widerruf unberührt.
+                </p>
+
+                <h3>Widerspruchsrecht gegen die Datenerhebung in besonderen Fällen sowie gegen Direktwerbung (Art. 21 DSGVO)</h3>
+                <p>
+                    WENN DIE DATENVERARBEITUNG AUF GRUNDLAGE VON ART. 6 ABS. 1 LIT. E ODER F DSGVO ERFOLGT, HABEN SIE
+                    JEDERZEIT DAS RECHT, AUS GRÜNDEN, DIE SICH AUS IHRER BESONDEREN SITUATION ERGEBEN, GEGEN DIE
+                    VERARBEITUNG IHRER PERSONENBEZOGENEN DATEN WIDERSPRUCH EINZULEGEN; DIES GILT AUCH FÜR EIN AUF DIESE
+                    BESTIMMUNGEN GESTÜTZTES PROFILING. DIE JEWEILIGE RECHTSGRUNDLAGE, AUF DENEN EINE VERARBEITUNG BERUHT,
+                    ENTNEHMEN SIE DIESER DATENSCHUTZERKLÄRUNG. WENN SIE WIDERSPRUCH EINLEGEN, WERDEN WIR IHRE BETROFFENEN
+                    PERSONENBEZOGENEN DATEN NICHT MEHR VERARBEITEN, ES SEI DENN, WIR KÖNNEN ZWINGENDE SCHUTZWÜRDIGE GRÜNDE
+                    FÜR DIE VERARBEITUNG NACHWEISEN, DIE IHRE INTERESSEN, RECHTE UND FREIHEITEN ÜBERWIEGEN ODER DIE
+                    VERARBEITUNG DIENT DER GELTENDMACHUNG, AUSÜBUNG ODER VERTEIDIGUNG VON RECHTSANSPRÜCHEN (WIDERSPRUCH
+                    NACH ART. 21 ABS. 1 DSGVO).
+                </p>
+
+                <h3>Beschwerderecht bei der zuständigen Aufsichtsbehörde</h3>
+                <p>
+                    Im Falle von Verstößen gegen die DSGVO steht den Betroffenen ein Beschwerderecht bei einer
+                    Aufsichtsbehörde, insbesondere in dem Mitgliedstaat ihres gewöhnlichen Aufenthalts, ihres Arbeitsplatzes
+                    oder des Orts des mutmaßlichen Verstoßes zu. Das Beschwerderecht besteht unbeschadet anderweitiger
+                    verwaltungsrechtlicher oder gerichtlicher Rechtsbehelfe.
+                </p>
+
+                <h3>Recht auf Datenübertragbarkeit</h3>
+                <p>
+                    Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung eines Vertrags
+                    automatisiert verarbeiten, an sich oder an einen Dritten in einem gängigen, maschinenlesbaren Format
+                    aushändigen zu lassen. Sofern Sie die direkte Übertragung der Daten an einen anderen Verantwortlichen
+                    verlangen, erfolgt dies nur, soweit es technisch machbar ist.
+                </p>
+
+                <h3>Auskunft, Löschung und Berichtigung</h3>
+                <p>
+                    Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf unentgeltliche
+                    Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger und den Zweck
+                    der Datenverarbeitung und ggf. ein Recht auf Berichtigung oder Löschung dieser Daten. Hierzu sowie zu
+                    weiteren Fragen zum Thema personenbezogene Daten können Sie sich jederzeit an uns wenden.
+                </p>
+
+                <h3>Recht auf Einschränkung der Verarbeitung</h3>
+                <p>
+                    Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.
+                    Hierzu können Sie sich jederzeit an uns wenden. Das Recht auf Einschränkung der Verarbeitung besteht
+                    in folgenden Fällen:
+                </p>
+                <ul>
+                    <li>Wenn Sie die Richtigkeit Ihrer bei uns gespeicherten personenbezogenen Daten bestreiten, benötigen
+                    wir in der Regel Zeit, um dies zu überprüfen. Für die Dauer der Prüfung haben Sie das Recht, die
+                    Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.</li>
+                    <li>Wenn die Verarbeitung Ihrer personenbezogenen Daten unrechtmäßig geschah/geschieht, können Sie
+                    statt der Löschung die Einschränkung der Datenverarbeitung verlangen.</li>
+                    <li>Wenn wir Ihre personenbezogenen Daten nicht mehr benötigen, Sie sie jedoch zur Ausübung,
+                    Verteidigung oder Geltendmachung von Rechtsansprüchen benötigen, haben Sie das Recht, statt der
+                    Löschung die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.</li>
+                    <li>Wenn Sie einen Widerspruch nach Art. 21 Abs. 1 DSGVO eingelegt haben, muss eine Abwägung zwischen
+                    Ihren und unseren Interessen vorgenommen werden. Solange noch nicht feststeht, wessen Interessen
+                    überwiegen, haben Sie das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten
+                    zu verlangen.</li>
+                </ul>
+
+                <h2>4. Datenerfassung auf dieser Website</h2>
+
+                <h3>Cookies</h3>
+                <p>
+                    Unsere Internetseiten verwenden nur technisch notwendige Cookies. Cookies sind kleine Textdateien, die
+                    auf Ihrem Rechner abgelegt werden und die Ihr Browser speichert. Diese Cookies dienen ausschließlich
+                    der Funktionsfähigkeit der Website (z.B. Speicherung der Cookie-Zustimmung).
+                </p>
+                <p>
+                    Sie können Ihren Browser so einstellen, dass Sie über das Setzen von Cookies informiert werden und
+                    Cookies nur im Einzelfall erlauben, die Annahme von Cookies für bestimmte Fälle oder generell
+                    ausschließen sowie das automatische Löschen der Cookies beim Schließen des Browsers aktivieren.
+                    Bei der Deaktivierung von Cookies kann die Funktionalität dieser Website eingeschränkt sein.
+                </p>
+
+                <h3>Server-Log-Dateien</h3>
+                <p>
+                    Der Provider der Seiten erhebt und speichert automatisch Informationen in so genannten Server-Log-Dateien,
+                    die Ihr Browser automatisch an uns übermittelt. Dies sind:
+                </p>
+                <ul>
+                    <li>Browsertyp und Browserversion</li>
+                    <li>verwendetes Betriebssystem</li>
+                    <li>Referrer URL</li>
+                    <li>Hostname des zugreifenden Rechners</li>
+                    <li>Uhrzeit der Serveranfrage</li>
+                    <li>IP-Adresse</li>
+                </ul>
+                <p>
+                    Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenommen. Die Erfassung dieser
+                    Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der Websitebetreiber hat ein berechtigtes
+                    Interesse an der technisch fehlerfreien Darstellung und der Optimierung seiner Website – hierzu müssen
+                    die Server-Log-Files erfasst werden.
+                </p>
+
+                <h3>Kontaktformular</h3>
+                <p>
+                    Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem Anfrageformular
+                    inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall
+                    von Anschlussfragen bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
+                </p>
+                <p>
+                    Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage
+                    mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen
+                    erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse
+                    an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf
+                    Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde.
+                </p>
+                <p>
+                    Die von Ihnen im Kontaktformular eingegebenen Daten verbleiben bei uns, bis Sie uns zur Löschung
+                    auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die Datenspeicherung
+                    entfällt (z.B. nach abgeschlossener Bearbeitung Ihrer Anfrage). Zwingende gesetzliche Bestimmungen –
+                    insbesondere Aufbewahrungsfristen – bleiben unberührt.
+                </p>
+
+                <h3>Anfrage per E-Mail, Telefon oder WhatsApp</h3>
+                <p>
+                    Wenn Sie uns per E-Mail, Telefon, WhatsApp oder Telefax kontaktieren, wird Ihre Anfrage inklusive aller
+                    daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens
+                    bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
+                </p>
+                <p>
+                    Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage
+                    mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen
+                    erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse
+                    an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf
+                    Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde.
+                </p>
+
+                <h2>5. Soziale Medien</h2>
+                <p>
+                    Wir setzen auf unserer Website keine Social-Media-Plugins ein. Sollten Sie uns über soziale Netzwerke
+                    kontaktieren, gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
+                </p>
+
+                <h2>6. Plugins und Tools</h2>
+                <p>
+                    Diese Website verwendet keine Analyse-Tools, Tracking-Tools oder externe Plugins von Drittanbietern.
+                </p>
+
+                <p><em>Stand: Januar 2026</em></p>
+
+                <a href="index.html" class="back-link">← Zurück zur Startseite</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>H&G Service</h3>
+                    <p>Ihr zuverlässiger Partner für Renovierung, Reinigung und Gartengestaltung.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontakt</h4>
+                    <p>Albert-Schweitzer-Str. 24<br>32120 Hiddenhausen</p>
+                    <p>Tel: 0177 33376682</p>
+                    <p>E-Mail: info@hgservicewerk.de</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="impressum.html">Impressum</a></li>
+                        <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 H&G Service. Alle Rechte vorbehalten.</p>
+                <p class="made-by">Made by <a href="https://mas0n1x.online" target="_blank" rel="noopener noreferrer">Mas0n1x</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/protection.js"></script>
+</body>
+</html>
